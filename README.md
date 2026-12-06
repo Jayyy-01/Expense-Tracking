@@ -22,9 +22,9 @@ A RESTful API to track expenses, manage multi-user data securely, and analyze sp
    ```
    git clone https://github.com/Jayyy-01/Expense-Tracking
    ```
-2. Navigate to the project folder
+2. Navigate to the back-end folder
    ```
-   cd Expense-Tracking
+   cd Expense-Tracking/back-end
    ```
 3. Create and activate a virtual environment
    ```
@@ -42,12 +42,12 @@ A RESTful API to track expenses, manage multi-user data securely, and analyze sp
    ```
    pip install -r requirements.txt
    ```
-5. Create a MySQL database and update the connection details in the project's database configuration
+5. Set up the database: update the connection details in `database.py`
 6. Run the application
    ```
-   uvicorn app:app --reload
+   uvicorn main:app --reload
    ```
-7. Test APIs via the interactive docs
+7. Open the app and test the APIs via the interactive docs
    ```
    http://localhost:8000/docs
    ```
