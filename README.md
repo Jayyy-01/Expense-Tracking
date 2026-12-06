@@ -13,8 +13,8 @@ A RESTful API to track expenses, manage multi-user data securely, and analyze sp
 ## Prerequisites
 
 - Python 3
-- MySQL installed and running
 - Git
+- MySQL (optional): the app uses a local SQLite database by default
 
 ## Setup Steps
 
@@ -42,7 +42,13 @@ A RESTful API to track expenses, manage multi-user data securely, and analyze sp
    ```
    pip install -r requirements.txt
    ```
-5. Set up the database: update the connection details in `database.py`
+5. Database (optional): by default the app creates a local SQLite file (`expense.db`), so no setup is needed. To use MySQL instead, install the driver and set the `DATABASE_URL` environment variable before running
+   ```
+   pip install pymysql
+   ```
+   ```
+   DATABASE_URL=mysql+pymysql://user:password@localhost:3306/expense_db
+   ```
 6. Run the application
    ```
    uvicorn main:app --reload
