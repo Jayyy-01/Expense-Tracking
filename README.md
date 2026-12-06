@@ -2,7 +2,7 @@
 
 A RESTful API to track expenses, manage multi-user data securely, and analyze spending patterns — built with FastAPI.
 
-##  Tech Stack
+## Tech Stack
 
 - Python, FastAPI
 - MySQL + SQLAlchemy (ORM)
@@ -10,7 +10,13 @@ A RESTful API to track expenses, manage multi-user data securely, and analyze sp
 - Pandas (analytics, Excel export)
 - HTML/CSS/JS (frontend)
 
-##  Setup Steps
+## Prerequisites
+
+- Python 3
+- MySQL installed and running
+- Git
+
+## Setup Steps
 
 1. Clone the repository
    ```
@@ -20,25 +26,33 @@ A RESTful API to track expenses, manage multi-user data securely, and analyze sp
    ```
    cd Expense-Tracking
    ```
-3. Create a virtual environment
+3. Create and activate a virtual environment
    ```
    python -m venv venv
+   ```
+   Mac/Linux:
+   ```
    source venv/bin/activate
+   ```
+   Windows:
+   ```
+   venv\Scripts\activate
    ```
 4. Install dependencies
    ```
    pip install -r requirements.txt
    ```
-5. Run the application
+5. Create a MySQL database and update the connection details in the project's database configuration
+6. Run the application
    ```
    uvicorn app:app --reload
    ```
-6. Test APIs via the interactive docs
+7. Test APIs via the interactive docs
    ```
    http://localhost:8000/docs
    ```
 
-##  Features
+## Features
 
 - Secure multi-user support with JWT authentication
 - Add, update, delete, and categorize expenses
@@ -47,9 +61,12 @@ A RESTful API to track expenses, manage multi-user data securely, and analyze sp
 - Automated Excel export — cuts manual reporting effort by ~80%
 - Input validation and error handling
 
-##  Future Improvements
+## Future Improvements
 
 - Budget limit alerts
 - Additional data visualization (charts/graphs)
 - Monthly/weekly automated email reports
-```
+
+## Author
+
+**Jayasree P** | [LinkedIn](https://www.linkedin.com/in/jayasree-p07) | [GitHub](https://github.com/Jayyy-01)
